@@ -47,6 +47,8 @@ interface Spec {
 // descriptions here would ship in the bundle unread.
 // What each tool does is said in comments: the prompt carries only the signatures and the NOTES in prompt.ts, so
 // descriptions here would ship in the bundle unread.
+// What each tool does is said in comments: the prompt carries only the signatures and the NOTES in prompt.ts, so
+// descriptions here would ship in the bundle unread.
 export const TOOLS: Spec[] = [
   // click: click an element
   { name: 'click', sig: '{"tool":"click","ref":"12"}', required: ['ref'] },
