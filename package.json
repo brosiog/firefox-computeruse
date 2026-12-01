@@ -25,11 +25,11 @@
     "check": "pnpm type-check && pnpm test && pnpm build && pnpm check:build && pnpm lint:addon && pnpm bench:lint"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "happy-dom": "^21.0.4",
-    "puppeteer-core": "25.18.1",
+    "puppeteer-core": "25.19.0",
     "typescript": "7.0.2",
-    "vitest": "5.1.1",
+    "vitest": "5.1.2",
     "wxt": "0.21.5"
   },
   "pnpm": {
